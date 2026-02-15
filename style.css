@@ -1,0 +1,71 @@
+/* Style global */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  background: linear-gradient(to right, #f0f0f0, #e0e0ff);
+  color: #333;
+}
+
+/* Navigation */
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  background: #333;
+  margin: 0;
+  padding: 0;
+}
+nav ul li a {
+  color: white;
+  padding: 1rem;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+nav ul li a:hover {
+  background: #555;
+}
+
+/* Sections */
+section {
+  padding: 2rem;
+  max-width: 900px;
+  margin: auto;
+  animation: fadeIn 1s ease-in;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Formulaire */
+form {
+  display: flex;
+  flex-direction: column;
+}
+form input, form textarea, form button {
+  margin: 0.5rem 0;
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+form button {
+  background: #333;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+form button:hover {
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+  }
+  section {
+    padding: 1rem;
+  }
+}
